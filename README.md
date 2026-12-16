@@ -33,3 +33,11 @@ Lower wing loading means aircraft is able to fly at lower speeds, and has lower 
 
                 Wing Loading  = Aircraft Weight/ Wing Area
                                 
+## Lift Equation : 
+
+                L = (Air density x (Air velocity)^2 x Wing Area x Coefficient of Lift)/2
+
+## Stall Speed : 
+                V = root(2W/pSC)
+
+                
