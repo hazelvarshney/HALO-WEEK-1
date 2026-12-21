@@ -9,14 +9,17 @@ Week 1
 3. Weight - Gravity acting downwards on a plane.
 4. Drag - Backward Force, mostly aerodynamic resistance.
 
+<img width="2296" height="650" alt="20261221_222730" src="https://github.com/user-attachments/assets/f47a96a4-5639-431c-bd5e-f08872208918" />
    
-
 For eq, L = W, T = D
 
 ## How a wing produces Lift:
 According to Newton's 3rd Law, the air deflected downwards exerts an upward force on the wing.
+<img width="2254" height="718" alt="20261221_222734" src="https://github.com/user-attachments/assets/11990720-a068-414e-b6d8-1b160fc93ee2" />
 
 ## Angle of Attack
+
+<img width="2179" height="548" alt="20261221_222742" src="https://github.com/user-attachments/assets/23ca82a8-9b54-403d-896f-d5ea006e77de" />
 
 More the alpha: 
 1. More the lift,
@@ -29,6 +32,8 @@ More the alpha:
 
 1. Fixed Wing - Lift is generated through forward motion relative to air.
 2. Multirotor Aircraft - Rotating propellers push air down, therefore producing upward thrust.
+
+<img width="2296" height="1162" alt="20261221_222745" src="https://github.com/user-attachments/assets/7cbff6af-95eb-4683-9229-5cd0e2174a21" />
 
 ##  Wing Loading : 
 Lower wing loading means aircraft is able to fly at lower speeds, and has lower stall speed.
@@ -47,6 +52,8 @@ Lower wing loading means aircraft is able to fly at lower speeds, and has lower 
 ## Flight Controller: 
 It is basically the CPU of a UAV. It processes sensor info and controls the motor outputs. 
 It executes flight modes and manages navigation commands.
+
+<img width="2296" height="979" alt="20261221_222824" src="https://github.com/user-attachments/assets/6903877a-f5f2-491e-8cf5-d1732cef8641" />
 
 ## ESCs, BLDC motors and propellers:
 
@@ -79,10 +86,14 @@ Monitors and interacts with the UAV. It displays flight status, its position, it
 3S battery -> 3 Cells
            -> Nominal Voltage : 3.7 V
            -> Fully Charged Voltage : 4.2 V
+<img width="2296" height="506" alt="20261221_222757" src="https://github.com/user-attachments/assets/a220e37e-ba01-47d0-bca1-ad34a2c0ef3e" />
+
 
 4S battery -> 4 Cells
            -> Nominal Voltage : 3.7 V
            -> Fully Charged Voltage : 4.2 V
+<img width="2296" height="541" alt="20261221_222800" src="https://github.com/user-attachments/assets/3b196aa1-f424-445b-82e2-ff607418fca7" />
+
 
 ## Battery Capacity and C-rating
 It tells how much charge a battery can store.
@@ -100,5 +111,7 @@ Theoretical Max discharge current ->
 4. Keep batteries away from excessive heat and flammable materials.
 5. Do not leave a charging battery unattended.
    
+## Practice Problems:
+<img width="2296" height="2632" alt="20261221_222803" src="https://github.com/user-attachments/assets/58fbc1b2-1151-48e2-b051-cfe8b09eeed4" />
 
                 
