@@ -9,6 +9,8 @@ Week 1 - Day 1
 3. Weight - Gravity acting downwards on a plane.
 4. Drag - Backward Force, mostly aerodynamic resistance.
 
+   
+
 For eq, L = W, T = D
 
 ## How a wing produces Lift:
@@ -39,5 +41,64 @@ Lower wing loading means aircraft is able to fly at lower speeds, and has lower 
 
 ## Stall Speed : 
                 V = root(2W/pSC)
+
+# Introduction to Drone Architecture
+
+## Flight Controller: 
+It is basically the CPU of a UAV. It processes sensor info and controls the motor outputs. 
+It executes flight modes and manages navigation commands.
+
+## ESCs, BLDC motors and propellers:
+
+1. BLDC motors - Brushless, Converts electrical energy to mechanical energy.
+2. ESCs - Electronic Speed Controllers.
+          Controls the speed of the BLDC motors.
+          Receives commands from the flight controller and supplies electricity accordingly to the motors.
+3. Propellers - Converts rotational motion to aerodynamic thrust.
+
+## Telemetry:
+Communication of aircraft information such as Battery voltage, altitude, GPS position, aircraft status, etc.
+to an external system. 
+
+## Ground Control Station:
+Monitors and interacts with the UAV. It displays flight status, its position, its battery info, telemetry etc.
+
+# Basic Electronics and Power Systems
+
+## Ohm's Law 
+          V = IR
+
+## LIPO battery
+
+1. Cell Count (s) - Tells battery Voltage
+2. Capacity (mAh) - Amount of charge stored.
+3. C-rating - Maximum discharge rate.
+
+## Understanding 3S and 4S
+
+3S battery -> 3 Cells
+           -> Nominal Voltage : 3.7 V
+           -> Fully Charged Voltage : 4.2 V
+
+4S battery -> 4 Cells
+           -> Nominal Voltage : 3.7 V
+           -> Fully Charged Voltage : 4.2 V
+
+## Battery Capacity and C-rating
+It tells how much charge a battery can store.
+
+### C-rating : 
+How quickly a battery can discharge relative to its capacity.
+
+Theoretical Max discharge current ->
+              Imax = Capacity(Ah) x C-rating
+
+## LIPO battery safety
+1. Do not overcharge beyond 4.2V per cell.
+2. Store batteries at recommended storage voltage, commonly 3.8V per cell.
+3. Do not use damaged batteries.
+4. Keep batteries away from excessive heat and flammable materials.
+5. Do not leave a charging battery unattended.
+   
 
                 
